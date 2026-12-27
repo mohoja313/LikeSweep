@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: node --check extension/content.js
+      - name: Validate manifest
+        run: python3 -m json.tool extension/manifest.json > /dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LikeSweep
+          path: extension/
