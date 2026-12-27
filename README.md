@@ -15,10 +15,5 @@ A Chrome extension that removes your Instagram likes in batches.
 3. روی Load unpacked بزنید و پوشه‌ی `extension` را انتخاب کنید.
 4. صفحه‌ی https://www.instagram.com/your_activity/interactions/likes/ را باز کنید.
 
-## هشدار
-استفاده از ابزار خودکار خلاف قوانین اینستاگرام است و ممکن است اکانت محدود یا مسدود شود. مسئولیت استفاده با خود شماست.
-
-Automation is against Instagram's terms and may get your account restricted or banned. Use at your own risk.
-
 ## فونت
 [Mikhak](https://github.com/aminabedi68/Mikhak) تحت مجوز SIL OFL 1.1، متن مجوز در `extension/fonts/OFL.txt`.
