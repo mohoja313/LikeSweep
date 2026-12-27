@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "LikeSweep",
+  "version": "1.0.0",
+  "description": "لایک‌روب: برداشتن دسته‌ای لایک‌های اینستاگرام | Bulk unlike for Instagram",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "fonts/*.woff2"
+      ],
+      "matches": [
+        "https://www.instagram.com/*"
+      ]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
